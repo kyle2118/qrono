@@ -1,0 +1,6 @@
+.build/
+Qrono.app/
+.DS_Store
+xcuserdata/
+*.xcuserstate
+input/*
